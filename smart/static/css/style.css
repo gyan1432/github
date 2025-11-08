@@ -1,0 +1,222 @@
+/* static/css/style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Light gray-green background */
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50; /* Green theme */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.main-nav {
+    background-color: #38761d; /* Darker green */
+}
+
+.main-nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.main-nav li a {
+    display: block;
+    color: rgb(250, 249, 249);
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.main-nav li a:hover {
+    background-color: #6aa84f; /* Lighter green on hover */
+}
+
+.container {
+    padding: 20px;
+    max-width: 1400px;
+    margin: 20px auto;
+    text-align: center;
+    background: rgb(219, 248, 161);
+    
+    border-radius: 8px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Weather Card Design --- */
+.weather-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 6px;
+    background-color: #e8f5e9; /* Very light green */
+    min-height: 100px;
+    text-align: center;
+}
+
+.weather-card h3 {
+    color: #00796b; /* Teal for prominence */
+    margin-top: 0;
+}
+.temp-large {
+    font-size: 3em;
+    font-weight: bold;
+    color: #d35400; /* Orange for temperature */
+}
+
+/* --- Feedback Form Design --- */
+.feedback-form{
+    background-color: #c3e6cb;
+    width: 40%;;
+    /* padding-left: 20%; */
+    margin-left: 30%;
+    border-radius: 3%;
+    
+
+}
+.feedback-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.feedback-form input[type="text"], 
+.feedback-form input[type="email"], 
+.feedback-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Important for padding/border not to increase overall width */
+}
+
+.feedback-form button {
+    background-color: #f39c12; /* Amber/Yellow for action */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.feedback-form button:hover {
+    background-color: #e67e22;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.9em;
+}
+.success-message {
+    color: #155724; /* Dark green text */
+    background-color: #d4edda; /* Light green background */
+    border: 1px solid #c3e6cb;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.chrome-logo {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.chrome-logo img {
+    width: 60px; /* Adjust size */
+    height: 60px;
+    transition: transform 0.3s;
+}
+
+.chrome-logo img:hover {
+    transform: scale(1.2); /* Grow on hover */
+}
+
+.chrome-logo p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+}
+ @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      nav { gap: 8px; font-size: 0.95rem; }
+    }
+
+    @media (max-width: 520px) {
+      body { padding: 10px; }
+      header { flex-direction: column; align-items: flex-start; gap: 8px; }
+      nav { width: 100%; display: flex; justify-content: space-between; }
+      .cards { grid-template-columns: 1fr; }
+      .logo { font-size: 1rem; }
+    }
+    footer {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+footer h4 {
+  color: #c8e6c9;
+  margin-bottom: 10px;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-subscribe input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  width: 70%;
+  margin-top: 5px;
+}
+
+.footer-subscribe button {
+  background: #1b5e20;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.footer-subscribe button:hover {
+  background: #43a047;
+}
+
+.footer-social i {
+  font-size: 20px;
+  margin: 0 5px;
+  transition: color 0.3s;
+}
+
+.footer-social i:hover {
+  color: #a5d6a7;
+}

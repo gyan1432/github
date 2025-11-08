@@ -1,0 +1,18 @@
+{% extends "index.html" %}
+
+{% block title %}Weather Forecast - Smart Farm{% endblock %}
+
+{% block content %}
+    <h2>Weather Forecast and Advisory</h2>
+    <div class="weather-controls">
+        <input type="text" id="city-input" placeholder="Enter City (e.g., Pune)">
+        <button onclick="fetchWeather()">Get Weather</button>
+    </div>
+    
+    <div id="weather-display" class="weather-card">
+        <p>Enter a city and click 'Get Weather' to see the current conditions.</p>
+    </div>
+
+    
+
+{% endblock %}

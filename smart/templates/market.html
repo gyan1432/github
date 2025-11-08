@@ -1,0 +1,91 @@
+{% extends "index.html" %}
+
+{% block title %}Market Rates - Smart Farm{% endblock %}
+
+{% block content %}
+    <h2>Current Market Rates (Mandi Prices) 📈</h2>
+    <p>Real-time commodity prices help you decide when and where to sell your produce for the best return.</p>
+
+    <div class="market-controls">
+        <label for="commodity-select">Select Commodity:</label>
+        <select id="commodity-select">
+            <option value="wheat">Wheat</option>
+            <option value="rice">Rice</option>
+            <option value="cotton">Cotton</option>
+            <option value="onion">Onion</option>
+        </select>
+        <label for="location-select">Select Location:</label>
+        <select id="location-select">
+            <option value="mumbai">Mumbai APMC</option>
+            <option value="delhi">Azadpur Mandi</option>
+        </select>
+        </div>
+
+    <table class="market-table">
+        <thead>
+            <tr>
+                <th>Commodity</th>
+                <th>Location</th>
+                <th>Min Price (₹/Quintal)</th>
+                <th>Max Price (₹/Quintal)</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Wheat</td>
+                <td>Mumbai APMC</td>
+                <td>2,250</td>
+                <td>2,400</td>
+                <td>10-Oct-2025</td>
+            </tr>
+            <tr>
+                <td>Rice (Basmati)</td>
+                <td>Azadpur Mandi</td>
+                <td>4,500</td>
+                <td>5,100</td>
+                <td>10-Oct-2025</td>
+            </tr>
+            <tr>
+                <td>Cotton</td>
+                <td>Gujarat Mandi</td>
+                <td>6,800</td>
+                <td>7,200</td>
+                <td>09-Oct-2025</td>
+            </tr>
+        </tbody>
+    </table>
+    <a href=" https://enam.gov.in" class="scheme-link">View Details</a>
+
+    <style>
+        /* Market specific CSS (You can add this to static/css/style.css) */
+        .market-controls {
+            margin-bottom: 20px;
+            padding: 10px;
+            background-color: #f0f0f0;
+            border-radius: 6px;
+        }
+        .market-controls label, .market-controls select {
+            margin-right: 15px;
+            font-size: 1em;
+        }
+        .market-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .market-table th, .market-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        .market-table th {
+            background-color: #4CAF50; /* Green header */
+            color: white;
+            font-weight: bold;
+        }
+        .market-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+{% endblock %}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup - Smart Farm Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        /* Signup specific CSS */
+        .signup-container {
+            width: 100%;
+            max-width: 450px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .signup-container h2 {
+            color: #38761d;
+            margin-bottom: 25px;
+        }
+        .signup-form input[type="text"], 
+        .signup-form input[type="email"],
+        .signup-form input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .signup-form button {
+            background-color: #4CAF50; /* Green submit button */
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+        .signup-form button:hover {
+            background-color: #38761d;
+        }
+        .login-link {
+            margin-top: 15px;
+            display: block;
+            color: #f39c12;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="signup-container">
+        <h2>New Farmer Registration 🧑‍🌾</h2>
+        
+        <form class="signup-form" method="POST" action="{{ url_for('signup') }}">
+            
+            <input type="text" name="name" placeholder="Full Name" required>
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <input type="text" name="username" placeholder="Choose Username" required>
+
+            <input type="password" name="password" placeholder="Choose Password" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+        
+        <a href="{{ url_for('login') }}" class="login-link">Already have an account? Log In here.</a>
+    </div>
+
+</body>
+</html>
